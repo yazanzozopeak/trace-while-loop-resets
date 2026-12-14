@@ -17,6 +17,11 @@ class TraceTests(unittest.TestCase):
         rows = trace('control')
         self.assertEqual(rows[-2:], [('CONTINUE',3),('GUARD_FALSE',3)])
 
+    def test_budget_rejects_bool_and_float(self):
+        for bad in (True, 2.5):
+            with self.subTest(budget=bad), self.assertRaises(ValueError):
+                trace('control', budget=bad)
+
     def test_bad_budget_or_mode(self):
         for args in [('other', 5), ('repeat',0)]:
             with self.assertRaises(ValueError):

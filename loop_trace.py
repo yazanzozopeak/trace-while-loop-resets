@@ -2,7 +2,7 @@
 import json
 
 def trace(mode, budget=7):
-    if mode not in ('repeat', 'exit', 'control') or budget < 1:
+    if mode not in ('repeat', 'exit', 'control') or type(budget) is not int or budget < 1:
         raise ValueError('invalid mode or budget')
     out = []
     i = 0
