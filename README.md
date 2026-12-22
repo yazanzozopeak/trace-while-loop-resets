@@ -12,3 +12,9 @@ Inspired by this [r/learnpython question](https://www.reddit.com/r/learnpython/c
 مسارين بنفس نقطة الانطلاق: تصفير العدّاد ثم الرجوع للشرط بيكرّر هالمثال. تصفيره ثم الخروج بـ break ما بيرجع للشرط. والتجربة التالتة بتأكد إن continue من دون تصفير بيتوقف بشكل طبيعي.
 
 The trace is a bounded model of the control flow, not an interpreter for arbitrary Python. No stock footage is included.
+
+## Related ZoZoPeak projects | مشاريع ZoZoPeak المرتبطة
+
+- [Dirasah & Taalim — interactive Arabic lessons](https://github.com/yazanzozopeak/dirasah-taalim-g8)
+- [Public project directory | دليل جميع المشاريع العامة](https://github.com/yazanzozopeak/zozopeak-tools-showcase/blob/main/PROJECTS.md)
+
